@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Login page </title>
+    </head>
+    <body>
+        {% extends 'home.html' %}
+
+{% block content %}
+<div class="container">
+    <h2>Employee Management System</h2>
+    <h3>Login</h3>
+
+    <form method="POST">
+        {% csrf_token %}
+        <input type="text" name="username" placeholder="Enter Username"><br>
+        <input type="password" name="password" placeholder="Enter Password"><br>
+
+        <button type="submit">Login</button>
+    </form>
+
+    <br>
+    <a href="{% url 'register' %}">New User? Register</a>
+</div>
+{% endblock %}
+    </body>
+</html>

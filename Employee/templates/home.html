@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Management System</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f4f4f4;
+            text-align: center;
+        }
+        .container {
+            width: 350px;
+            margin: auto;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+            margin-top: 50px;
+            box-shadow: 0 0 10px gray;
+        }
+        input {
+            width: 90%;
+            padding: 8px;
+            margin: 8px;
+        }
+        button {
+            padding: 8px 15px;
+            background: blue;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+        h2 {
+            color: darkblue;
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome to home page</h1>
+    <a href="{% url 'home' %}">Home</a> &NonBreakingSpace;
+    <a href="{% url 'login' %}">login</a> &NonBreakingSpace;
+    <a href="{% url 'register' %}">register</a> &NonBreakingSpace;
+    <a href="{% url 'update' %}">update</a> &NonBreakingSpace;
+    <a href="{% url 'delete' %}">delete</a> &NonBreakingSpace;
+    <a href="{% url 'dashboard' %}">Dashboard</a>
+    {% block content %}
+    {% endblock %}
+    
+
+
+</body>
+</html>
